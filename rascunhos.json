@@ -259,7 +259,7 @@
                     },
                     {
                         "pergunta": "Como assinar pagando com Pix?",
-                        "resposta": "Para pagar com Pix, acesse sua conta pelo site do **RecordPlus** em: [https://www.recordplus.com/](https://www.recordplus.com/) e gere o QR Code único.\n\nO método de pagamento via Pix não acontece de forma recorrente, ou seja, todos os meses você precisará entrar na conta e gerar um novo QR code e pagá-lo para liberar seu acesso como assinante. Depois que o Pix é compensado, o acesso é liberado na hora.\n\nAlém disso, reforçamos que o cliente deve pagar unicamente via QR Code.\n\n_Nunca faça o Pix com outros dados, como CPNJ, pois isso não liberará seu acesso como assinante._"
+                        "resposta": "Para pagar com Pix, acesse sua conta pelo site do **RecordPlus** em: [https://www.recordplus.com/](https://www.recordplus.com/) e gere o QR Code único.\n\nVale lembrar que cada QR code é individual e corresponde ao pagamento do plano selecionado. Assinando via Pix, você estará aceitando a modalidade de Pix recorrente, sem a necessidade de gerar um novo QR Code ao final de cada ciclo. Depois que o Pix é compensado, o acesso é liberado na hora.\n\nNunca faça o Pix com outros dados, como CPNJ, pois isso não liberará seu acesso como assinante. Sempre pague utilizando o QR Code gerado.\n"
                     },
                     {
                         "pergunta": "Como alterar o cartão cadastrado no RecordPlus?",
