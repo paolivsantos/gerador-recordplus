@@ -452,10 +452,6 @@
                         "resposta": "A qualidade da imagem poderá oscilar conforme o dispositivo utilizado, a localização geográfica, a largura de banda disponível e a velocidade da conexão com a Internet. Por isso o **RecordPlus** não faz quaisquer afirmações ou garantias sobre a qualidade da imagem na sua tela.\n\nRecomenda-se uma velocidade mínima de download de 5.0 Mbps para receber conteúdo em HD, definido como resolução 720 p ou superior.\n\nRecomenda-se uma velocidade mínima de download de 25.0 Mbps para receber conteúdo em Full HD, definido como resolução superior a 1080p."
                     },
                     {
-                        "pergunta": "",
-                        "resposta": ""
-                    },
-                    {
                         "pergunta": "Demais dispositivos compatíveis",
                         "resposta": "Além das Smart TVs mencionadas acima, iOS, Android e computadores, o RecordPlus também foi desenvolvido para funcionar no espelhamento via Chromecast, do Google, e Fire TV, da Amazon. Por enquanto não temos versões autorizadas do RecordPlus para demais acessórios similares (ex.: Apple TV, Roku, etc)."
                     },
