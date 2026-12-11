@@ -476,56 +476,6 @@
                         "resposta": "Se o problema é apenas nas transmissões ao vivo, em que elas não carregam, verifique se você está usando um antivírus ou Adblock. Desative eles, feche o navegador e tente novamente.\n\nSe o travamento ocorre no conteúdo do catálogo, faça os seguintes testes:\n\n- Teste outros navegadores;\n- Limpe o cache do seu navegador em configurações;\n- Se estiver utilizando a conexão Wi-Fi, opte pela cabeada para maior velocidade e estabilidade.\n\nSe os travamentos persistirem, procure-nos pelos canais de atendimento já informando os seguintes dados:\n\n- 1. Conteúdos que estão travando;\n- 2. Navegadores testados;\n- 3. Conexões testadas;\n- 4. E-mail ou CPF do cadastro\n\n**Atendimento RecordPlus:**\n\n- E-mail: suporte@recordplus.com\n- Telefone: 0800 759 3789 (de segunda à sexta-feira, das 8h até 23h)\n- Redes Sociais:\n - https://www.facebook.com/recordplus\n - https://www.instagram.com/recordplus"
                     }
                 ]
-            },
-            {
-                "tipo": "categoria_faq",
-                "nome_categoria": "FAQ Rebranding PlayPlus",
-                "perguntas": [
-                    {
-                        "pergunta": "Por que o PlayPlus virou RecordPlus?",
-                        "resposta": "Queremos que a marca **RECORD** esteja ainda mais presente no dia a dia dos nossos clientes. Essa nova fase do nosso serviço de streaming merece carregar o nome da emissora que há mais de 70 anos informa e entretém os brasileiros."
-                    },
-                    {
-                        "pergunta": "O que significa o novo nome?",
-                        "resposta": "**RecordPlus** traz o nome que todos os brasileiros conhecem: Record. Um símbolo de jornalismo, regionalismo e responsabilidade — agora também presente na sua plataforma de streaming."
-                    },
-                    {
-                        "pergunta": "O PlayPlus foi vendido ou adquirido por outra empresa?",
-                        "resposta": "Não. Tanto o **PlayPlus** quanto o **RecordPlus** continuam pertencendo à **RECORD**. Trata-se de uma mudança de posicionamento e identidade da marca."
-                    },
-                    {
-                        "pergunta": "O novo visual impacta a qualidade do serviço?",
-                        "resposta": "Não. A mudança está relacionada ao posicionamento da marca. A qualidade, usabilidade e os conteúdos da plataforma continuam sendo nossa prioridade."
-                    },
-                    {
-                        "pergunta": "O que muda no serviço que eu já uso?",
-                        "resposta": "Nada. Seus planos e formas de pagamento continuam os mesmos, sem necessidade de alteração."
-                    },
-                    {
-                        "pergunta": "Preciso mudar meu plano ou forma de pagamento?",
-                        "resposta": "Não é necessário, o fluxo de cobrança continuará o mesmo!"
-                    },
-                    {
-                        "pergunta": "Os preços vão mudar no RecordPlus?",
-                        "resposta": "Não vão mudar, os preços dos planos mensal, semestral e anual continuarão os mesmos."
-                    },
-                    {
-                        "pergunta": "Os canais de atendimento e suporte continuam os mesmos?",
-                        "resposta": "Atualizamos nossos canais de atendimento para acompanhar essa nova fase. Agora, você pode falar com a gente por:\n\n- suporte@recordplus.com\n- https://www.facebook.com/recordplus\n- https://www.instagram.com/recordplus"
-                    },
-                    {
-                        "pergunta": "Minha conta ou assinatura serão afetados?",
-                        "resposta": "Não. Sua conta, histórico e dados continuam exatamente como estão. A mudança é apenas de nome e identidade visual."
-                    },
-                    {
-                        "pergunta": "Preciso baixar um novo aplicativo ou fazer alguma reinstalação?",
-                        "resposta": "Não precisa se preocupar! A atualização será feita automaticamente pelo seu dispositivo, como já acontece com outras atualizações de app."
-                    },
-                    {
-                        "pergunta": "Como faço para entrar no site?",
-                        "resposta": "É só acessar o novo endereço da plataforma: [https://recordplus.com/](https://recordplus.com/)"
-                    }
-                ]
             }
         ]
     }
