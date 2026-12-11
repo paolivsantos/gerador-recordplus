@@ -456,8 +456,8 @@
                         "resposta": ""
                     },
                     {
-                        "pergunta": "Em quais sistemas operacionais consigo assistir ao RecordPlus?",
-                        "resposta": "- iOS 12 (ou superior);\n- Android - versão 5.0 API 21 (ou superior);\n- LG/WebOS: Modelos fabricados nos últimos 5 anos com sistema operacional atualizado.\n- Samsung/Tizen: Modelos fabricados nos últimos 5 anos , Tizen 6.0 (ou superior)."
+                        "pergunta": "Demais dispositivos compatíveis",
+                        "resposta": "Além das Smart TVs mencionadas acima, iOS, Android e computadores, o RecordPlus também foi desenvolvido para funcionar no espelhamento via Chromecast, do Google, e Fire TV, da Amazon. Por enquanto não temos versões autorizadas do RecordPlus para demais acessórios similares (ex.: Apple TV, Roku, etc)."
                     },
                     {
                         "pergunta": "Vídeo só carregando ou travando na Smart TV. Como resolver?",
